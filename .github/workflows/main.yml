@@ -27,7 +27,7 @@ jobs:
       run: flutter build apk --release
 
     - name: Upload APK to Release
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: MedMonitor-Pro-APK
         path: build/app/outputs/flutter-apk/app-release.apk
